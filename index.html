@@ -76,6 +76,71 @@
             object-fit: cover;
             border-radius: 16px;
         }
+
+        /* ===== Global Responsive Fixes ===== */
+
+/* Ensure images and charts always scale */
+img, canvas {
+    max-width: 100% !important;
+    height: auto !important;
+    display: block;
+    margin: 0 auto;
+}
+
+.chart-container {
+    width: 100% !important;
+    height: auto !important;
+    min-height: 220px; /* fallback */
+}
+
+/* iPhone & small mobiles (<768px) */
+@media (max-width: 767px) {
+    h1 {
+        font-size: 1.8rem !important;
+        line-height: 2.2rem !important;
+    }
+    .text-xl { font-size: 1rem !important; }
+    .text-3xl { font-size: 1.5rem !important; }
+
+    .metric-card {
+        padding: 12px !important;
+    }
+
+    /* Charts stack properly */
+    .chart-wrapper {
+        padding: 16px !important;
+    }
+
+    /* Fix your custom .new image */
+    .new {
+        width: 100% !important;
+        height: auto !important;
+    }
+}
+
+/* Tablets (768px – 1024px) */
+@media (min-width: 768px) and (max-width: 1024px) {
+    h1 {
+        font-size: 2.5rem !important;
+    }
+    .chart-container {
+        min-height: 280px !important;
+    }
+    .new {
+        width: 70% !important;
+    }
+}
+
+/* Large screens (desktops >1024px) */
+@media (min-width: 1025px) {
+    .chart-container {
+        min-height: 380px !important;
+    }
+    .new {
+        width: 40% !important;
+    }
+}
+
         
     </style>
 </head>
